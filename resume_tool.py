@@ -45,7 +45,7 @@ if st.button("🚀 一键升华（免费体验）", type="primary"):
                     reply = result['choices'][0]['message']['content']
                     
                     st.success("✅ 优化完成！可以直接复制下方内容：")
-                    st.code(reply, language="markdown")
+                    st.markdown(reply)
                     
             except Exception as e:
                 st.error(f"出错了，请检查云端密钥配置: {e}")
